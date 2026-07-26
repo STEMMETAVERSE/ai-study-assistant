@@ -22,7 +22,8 @@ if st.button("Send"):
     if not topic.strip(): 
         st.warning("Please enter a question.") 
     elif not HF_TOKEN: 
-        st.error("Your HF_TOKEN secret key is entirely missing from Settings!") else:
+        st.error("Your HF_TOKEN secret key is entirely missing from Settings!") 
+    else:
         with st.spinner("Processing natively through the cluster..."): 
             try:
                 # 3. Route via internal endpoints rather than requests.post 
